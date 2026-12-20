@@ -8,7 +8,10 @@
 
 ## Что в репозитории
 
-В папке `lite-template/` — инструкции для работы по этому процессу.
+- `lite-template/`. Процесс для работы с одним агентом. Память проекта, правила для агента и доска задач.
+- `pro-template/`. Процесс для команды агентов с ролями. Архитектор пишет техническое задание, разработчик делает работу, ревьюер проверяет её и возвращает на доработку. Задачи на общей доске, договорённости в файлах проекта, поэтому агенты работают параллельно и не мешают друг другу, а новый чат продолжает с того же места.
+
+Какой выбрать. Если хватает одного агента, берите `lite-template`. Если нужны роли и несколько агентов параллельно, берите `pro-template`.
 
 ## ИИ-наставник
 
@@ -24,10 +27,12 @@
 
 Подробнее: https://tutor.diworld.pro
 
+Освоить `pro-template` помогает продвинутое обучение с ИИ-наставником. За 3–4 часа он проведёт через учебный проект с архитектором, разработчиком и ревьюером и объяснит каждый шаг. Подробнее https://tutor.diworld.pro/full.html
+
 Как перенести процесс на свой проект: https://tutor.diworld.pro/guide.html
 
 ## Лицензия
 
 [CC BY-NC-SA 4.0](LICENSE). Шаблон можно использовать и менять в своих проектах, включая рабочие. Продавать курс, шаблон или материалы на их основе нельзя.
 
-Плагин Obsidian Kanban в `lite-template/.obsidian/plugins/obsidian-kanban/` распространяется под [GPL-3.0](lite-template/.obsidian/plugins/obsidian-kanban/LICENSE), автор — [mgmeyers](https://github.com/community-archive/obsidian-kanban).
+Плагин Obsidian Kanban в `lite-template/.obsidian/plugins/obsidian-kanban/` и `pro-template/.obsidian/plugins/obsidian-kanban/` распространяется под [GPL-3.0](lite-template/.obsidian/plugins/obsidian-kanban/LICENSE), автор — [mgmeyers](https://github.com/community-archive/obsidian-kanban).
